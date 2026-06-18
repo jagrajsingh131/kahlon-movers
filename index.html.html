@@ -1,0 +1,2108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kahlon Movers Melbourne | Local & Affordable Removalists</title>
+    <meta name="description" content="Professional removalists in Melbourne. House moves, office relocation, furniture removal & storage. Call 0469 913 334 for free quote.">
+    <meta name="keywords" content="removalists Melbourne, furniture removal, house movers, office relocation, interstate removalists, cheap movers, Kahlon Movers, storage Melbourne, packing services">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Kahlon Movers Melbourne | Local & Affordable Removalists">
+    <meta property="og:description" content="Professional removalists in Melbourne. House moves, office relocation, furniture removal & storage.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.kahlonmovers.com.au/">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Kahlon Movers Melbourne | Local & Affordable Removalists">
+    <meta name="twitter:description" content="Professional removalists in Melbourne. Call 0469 913 334 for free quote.">
+    <link rel="canonical" href="https://www.kahlonmovers.com.au/">
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+    /* ============================================================
+       KAHLON MOVERS MELBOURNE - SPACEX/STARLINK INSPIRED THEME
+       ============================================================ */
+
+    /* ---- CSS Variables ---- */
+    :root {
+        --bg-primary: #0a0e1a;
+        --bg-secondary: #0d1321;
+        --bg-card: rgba(255,255,255,0.03);
+        --bg-glass: rgba(255,255,255,0.05);
+        --border-glass: rgba(255,255,255,0.08);
+        --text-primary: #ffffff;
+        --text-secondary: rgba(255,255,255,0.7);
+        --text-muted: rgba(255,255,255,0.5);
+        --accent: #f5a623;
+        --accent-light: #ffc84d;
+        --accent-glow: rgba(245,166,35,0.3);
+        --success: #4ade80;
+        --danger: #f87171;
+        --info: #60a5fa;
+        --star: rgba(255,255,255,0.8);
+        --gradient-hero: radial-gradient(ellipse at center, rgba(245,166,35,0.08) 0%, transparent 70%);
+        --gradient-accent: linear-gradient(135deg, var(--accent), var(--accent-light));
+        --shadow-glow: 0 0 30px rgba(245,166,35,0.15);
+        --shadow-card: 0 8px 32px rgba(0,0,0,0.3);
+        --transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    /* ---- Reset & Base ---- */
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+        font-family:'Inter', sans-serif;
+        background:var(--bg-primary);
+        color:var(--text-primary);
+        overflow-x:hidden;
+        line-height:1.6;
+        -webkit-font-smoothing:antialiased;
+    }
+    h1,h2,h3,h4,h5,h6 { font-family:'Space Grotesk', sans-serif; font-weight:700; line-height:1.2; }
+    a { color:inherit; text-decoration:none; }
+    button { cursor:pointer; font-family:inherit; border:none; background:none; color:inherit; }
+    img { max-width:100%; display:block; }
+    ul { list-style:none; }
+    input,textarea,select { font-family:inherit; color:inherit; }
+
+    /* ---- Particle Canvas ---- */
+    #particle-canvas {
+        position:fixed; top:0; left:0; width:100%; height:100%;
+        z-index:0; pointer-events:none;
+    }
+
+    /* ---- Navigation ---- */
+    .navbar {
+        position:fixed; top:0; left:0; right:0; z-index:1000;
+        padding:0 5%;
+        height:72px;
+        display:flex; align-items:center; justify-content:space-between;
+        background:rgba(10,14,26,0.7);
+        backdrop-filter:blur(20px) saturate(180%);
+        -webkit-backdrop-filter:blur(20px) saturate(180%);
+        border-bottom:1px solid var(--border-glass);
+        transition:var(--transition);
+    }
+    .navbar.scrolled { height:60px; background:rgba(10,14,26,0.92); }
+    .nav-logo { font-family:'Space Grotesk', sans-serif; font-size:1.4rem; font-weight:700; color:var(--text-primary); }
+    .nav-logo span { color:var(--accent); }
+    .nav-links { display:flex; align-items:center; gap:2rem; }
+    .nav-links a {
+        font-size:0.88rem; font-weight:500; color:var(--text-secondary);
+        letter-spacing:0.02em; text-transform:uppercase;
+        transition:var(--transition); position:relative;
+    }
+    .nav-links a:hover, .nav-links a.active { color:var(--accent); }
+    .nav-links a::after {
+        content:''; position:absolute; bottom:-4px; left:0;
+        width:0; height:2px; background:var(--accent);
+        transition:width 0.3s ease;
+    }
+    .nav-links a:hover::after, .nav-links a.active::after { width:100%; }
+    .nav-cta {
+        padding:0.6rem 1.4rem; border-radius:6px;
+        background:var(--gradient-accent); color:#1a1200;
+        font-weight:600; font-size:0.85rem; text-transform:uppercase;
+        letter-spacing:0.03em; transition:var(--transition);
+        box-shadow:0 4px 15px rgba(245,166,35,0.25);
+    }
+    .nav-cta:hover { transform:translateY(-2px); box-shadow:0 6px 25px rgba(245,166,35,0.35); }
+    .nav-toggle { display:none; flex-direction:column; gap:5px; cursor:pointer; padding:5px; }
+    .nav-toggle span { display:block; width:24px; height:2px; background:var(--text-primary); transition:0.3s; }
+    .nav-toggle.active span:nth-child(1) { transform:rotate(45deg) translate(5px,5px); }
+    .nav-toggle.active span:nth-child(2) { opacity:0; }
+    .nav-toggle.active span:nth-child(3) { transform:rotate(-45deg) translate(5px,-5px); }
+
+    /* ---- Mobile Menu ---- */
+    .mobile-menu {
+        position:fixed; top:72px; left:0; right:0; bottom:0;
+        background:rgba(10,14,26,0.98); backdrop-filter:blur(30px);
+        z-index:999; padding:2rem 5%;
+        transform:translateX(100%); transition:transform 0.4s cubic-bezier(0.4,0,0.2,1);
+        display:flex; flex-direction:column; gap:1.5rem; overflow-y:auto;
+    }
+    .mobile-menu.open { transform:translateX(0); }
+    .mobile-menu a {
+        font-family:'Space Grotesk', sans-serif; font-size:1.3rem;
+        font-weight:600; color:var(--text-secondary);
+        padding:0.8rem 0; border-bottom:1px solid var(--border-glass);
+        transition:var(--transition);
+    }
+    .mobile-menu a:hover { color:var(--accent); padding-left:1rem; }
+    .mobile-menu .nav-cta { text-align:center; margin-top:1rem; }
+
+    /* ---- Sections ---- */
+    section { position:relative; z-index:1; }
+    .container { max-width:1200px; margin:0 auto; padding:0 5%; }
+    .section-header { text-align:center; margin-bottom:3rem; }
+    .section-header h2 {
+        font-size:clamp(1.8rem,4vw,2.8rem);
+        background:linear-gradient(135deg,var(--text-primary),var(--accent));
+        -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+        background-clip:text; margin-bottom:0.75rem;
+    }
+    .section-header p { color:var(--text-secondary); font-size:1.05rem; max-width:600px; margin:0 auto; }
+    .badge {
+        display:inline-block; padding:0.4rem 1rem; border-radius:50px;
+        border:1px solid var(--accent); color:var(--accent);
+        font-size:0.75rem; font-weight:600; text-transform:uppercase;
+        letter-spacing:0.08em; margin-bottom:1rem;
+    }
+
+    /* ---- Hero ---- */
+    .hero {
+        min-height:100vh; display:flex; align-items:center;
+        padding:120px 5% 80px; position:relative; overflow:hidden;
+        background:var(--gradient-hero);
+    }
+    .hero-grid { display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center; max-width:1200px; margin:0 auto; width:100%; }
+    .hero-content h1 {
+        font-size:clamp(2.2rem,5vw,3.8rem); font-weight:800;
+        line-height:1.1; margin-bottom:1.2rem;
+    }
+    .hero-content h1 .highlight { color:var(--accent); }
+    .hero-content .subtitle {
+        font-size:1.1rem; color:var(--text-secondary); margin-bottom:2rem;
+        line-height:1.7;
+    }
+    .hero-stats { display:flex; gap:2.5rem; margin-bottom:2rem; }
+    .hero-stat h3 { font-size:2rem; color:var(--accent); font-weight:700; }
+    .hero-stat p { font-size:0.8rem; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.05em; }
+    .hero-buttons { display:flex; gap:1rem; flex-wrap:wrap; }
+    .btn-primary {
+        padding:0.9rem 2rem; border-radius:8px;
+        background:var(--gradient-accent); color:#1a1200;
+        font-weight:700; font-size:0.95rem;
+        transition:var(--transition);
+        box-shadow:0 4px 20px rgba(245,166,35,0.3);
+        display:inline-flex; align-items:center; gap:0.5rem;
+    }
+    .btn-primary:hover { transform:translateY(-3px); box-shadow:0 8px30px rgba(245,166,35,0.4); }
+    .btn-secondary {
+        padding:0.9rem 2rem; border-radius:8px;
+        border:1px solid var(--border-glass);
+        background:var(--bg-glass); color:var(--text-primary);
+        font-weight:600; font-size:0.95rem;
+        backdrop-filter:blur(10px); transition:var(--transition);
+        display:inline-flex; align-items:center; gap:0.5rem;
+    }
+    .btn-secondary:hover { border-color:var(--accent); background:rgba(245,166,35,0.05); }
+
+    /* Hero Quote Form */
+    .hero-form-card {
+        background:var(--bg-glass); backdrop-filter:blur(20px);
+        border:1px solid var(--border-glass); border-radius:16px;
+        padding:2rem; box-shadow:var(--shadow-glow);
+    }
+    .hero-form-card h3 { font-size:1.2rem; margin-bottom:0.3rem; }
+    .hero-form-card .form-sub { font-size:0.8rem; color:var(--text-muted); margin-bottom:1.5rem; }
+    .form-group { margin-bottom:1rem; }
+    .form-group label { display:block; font-size:0.8rem; color:var(--text-secondary); margin-bottom:0.3rem; font-weight:500; }
+    .form-group input, .form-group textarea, .form-group select {
+        width:100%; padding:0.7rem 1rem; border-radius:8px;
+        border:1px solid var(--border-glass); background:rgba(255,255,255,0.03);
+        color:var(--text-primary); font-size:0.9rem;
+        transition:var(--transition);
+    }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+        outline:none; border-color:var(--accent);
+        box-shadow:0 0 0 3px rgba(245,166,35,0.1);
+    }
+    .form-row { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+    .form-group textarea { min-height:80px; resize:vertical; }
+    .btn-submit {
+        width:100%; padding:0.9rem; border-radius:8px;
+        background:var(--gradient-accent); color:#1a1200;
+        font-weight:700; font-size:0.95rem; border:none;
+        transition:var(--transition); margin-top:0.5rem;
+        display:flex; align-items:center; justify-content:center; gap:0.5rem;
+    }
+    .btn-submit:hover { transform:translateY(-2px); box-shadow:0 6px25px rgba(245,166,35,0.35); }
+    .btn-submit:disabled { opacity:0.6; cursor:not-allowed; transform:none; }
+    .spinner { display:none; width:18px; height:18px; border:2px solid rgba(0,0,0,0.2); border-top-color:#1a1200; border-radius:50%; animation:spin 0.8s linear infinite; }
+    .btn-submit.loading .spinner { display:block; }
+    .btn-submit.loading .btn-text { display:none; }
+    @keyframes spin { to { transform:rotate(360deg); } }
+
+    /* ---- Services ---- */
+    .services { padding:100px 0; background:linear-gradient(180deg,transparent,rgba(245,166,35,0.02),transparent); }
+    .services-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:1.5rem; }
+    .service-card {
+        background:var(--bg-card); border:1px solid var(--border-glass);
+        border-radius:16px; padding:2rem; transition:var(--transition);
+        position:relative; overflow:hidden;
+    }
+    .service-card::before {
+        content:''; position:absolute; top:0; left:0; right:0;
+        height:3px; background:var(--gradient-accent);
+        transform:scaleX(0); transition:transform 0.3s ease;
+    }
+    .service-card:hover::before { transform:scaleX(1); }
+    .service-card:hover {
+        transform:translateY(-5px); border-color:rgba(245,166,35,0.2);
+        box-shadow:var(--shadow-glow);
+    }
+    .service-icon {
+        width:56px; height:56px; border-radius:12px;
+        background:rgba(245,166,35,0.1); border:1px solid rgba(245,166,35,0.2);
+        display:flex; align-items:center; justify-content:center;
+        font-size:1.4rem; color:var(--accent); margin-bottom:1.2rem;
+    }
+    .service-card h3 { font-size:1.15rem; margin-bottom:0.6rem; }
+    .service-card p { font-size:0.88rem; color:var(--text-secondary); line-height:1.6; }
+    .service-link {
+        display:inline-flex; align-items:center; gap:0.4rem;
+        margin-top:1rem; color:var(--accent); font-size:0.85rem; font-weight:600;
+        transition:gap 0.3s ease;
+    }
+    .service-link:hover { gap:0.7rem; }
+
+    /* ---- Why Choose Us ---- */
+    .why-us { padding:100px 0; }
+    .why-grid { display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:center; }
+    .why-content h2 { font-size:clamp(1.6rem,3vw,2.4rem); margin-bottom:1rem; }
+    .why-content > p { color:var(--text-secondary); margin-bottom:2rem; }
+    .why-list { display:flex; flex-direction:column; gap:1.2rem; }
+    .why-item { display:flex; gap:1rem; }
+    .why-icon {
+        width:48px; height:48px; border-radius:12px; flex-shrink:0;
+        background:rgba(245,166,35,0.1); border:1px solid rgba(245,166,35,0.2);
+        display:flex; align-items:center; justify-content:center;
+        color:var(--accent); font-size:1.1rem;
+    }
+    .why-item h4 { font-size:1rem; margin-bottom:0.2rem; }
+    .why-item p { font-size:0.85rem; color:var(--text-secondary); }
+    .why-visual {
+        background:var(--bg-glass); border:1px solid var(--border-glass);
+        border-radius:20px; padding:2rem; backdrop-filter:blur(10px);
+        display:grid; grid-template-columns:1fr 1fr; gap:1rem;
+    }
+    .why-stat-box { text-align:center; padding:1.5rem; border-radius:12px; background:rgba(245,166,35,0.05); border:1px solid rgba(245,166,35,0.1); }
+    .why-stat-box h4 { font-size:1.8rem; color:var(--accent); }
+    .why-stat-box p { font-size:0.8rem; color:var(--text-muted); }
+
+    /* ---- Testimonials ---- */
+    .testimonials { padding:100px 0; background:linear-gradient(180deg,rgba(245,166,35,0.02),transparent); }
+    .testi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1.5rem; }
+    .testi-card {
+        background:var(--bg-card); border:1px solid var(--border-glass);
+        border-radius:16px; padding:2rem; transition:var(--transition);
+    }
+    .testi-card:hover { border-color:rgba(245,166,35,0.15); transform:translateY(-3px); }
+    .testi-stars { color:var(--accent); margin-bottom:1rem; font-size:0.9rem; }
+    .testi-text { font-size:0.9rem; color:var(--text-secondary); line-height:1.7; margin-bottom:1.2rem; font-style:italic; }
+    .testi-author { display:flex; align-items:center; gap:0.8rem; }
+    .testi-avatar {
+        width:44px; height:44px; border-radius:50%;
+        background:var(--gradient-accent); display:flex;
+        align-items:center; justify-content:center;
+        font-weight:700; color:#1a1200; font-size:1rem;
+    }
+    .testi-author h5 { font-size:0.95rem; }
+    .testi-author span { font-size:0.8rem; color:var(--text-muted); }
+
+    /* ---- Areas Served ---- */
+    .areas { padding:80px 0; }
+    .areas-grid { display:flex; flex-wrap:wrap; gap:0.7rem; justify-content:center; max-width:900px; margin:0 auto; }
+    .area-tag {
+        padding:0.5rem 1.2rem; border-radius:50px;
+        border:1px solid var(--border-glass); background:var(--bg-card);
+        font-size:0.85rem; color:var(--text-secondary);
+        transition:var(--transition); cursor:pointer;
+    }
+    .area-tag:hover { border-color:var(--accent); color:var(--accent); background:rgba(245,166,35,0.05); }
+
+    /* ---- Volume Calculator ---- */
+    .volume-calc { padding:100px 0; background:linear-gradient(180deg,transparent,rgba(245,166,35,0.02)); }
+    .calc-container { max-width:1000px; margin:0 auto; }
+    .calc-tabs { display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:1.5rem; justify-content:center; }
+    .calc-tab {
+        padding:0.6rem 1.2rem; border-radius:8px; border:1px solid var(--border-glass);
+        background:var(--bg-card); color:var(--text-secondary); font-size:0.85rem;
+        font-weight:500; cursor:pointer; transition:var(--transition);
+    }
+    .calc-tab:hover { border-color:var(--accent); color:var(--accent); }
+    .calc-tab.active { background:rgba(245,166,35,0.1); border-color:var(--accent); color:var(--accent); }
+    .calc-content { display:grid; grid-template-columns:1fr 300px; gap:2rem; }
+    .calc-items { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:1rem; }
+    .calc-item {
+        background:var(--bg-card); border:1px solid var(--border-glass);
+        border-radius:12px; padding:1rem; display:flex;
+        justify-content:space-between; align-items:center; transition:var(--transition);
+    }
+    .calc-item:hover { border-color:rgba(245,166,35,0.15); }
+    .calc-item-info h4 { font-size:0.85rem; font-weight:500; }
+    .calc-item-info span { font-size:0.75rem; color:var(--text-muted); }
+    .calc-qty { display:flex; align-items:center; gap:0.5rem; }
+    .qty-btn {
+        width:32px; height:32px; border-radius:8px;
+        border:1px solid var(--border-glass); background:var(--bg-glass);
+        color:var(--text-primary); font-size:1rem; display:flex;
+        align-items:center; justify-content:center; transition:var(--transition);
+    }
+    .qty-btn:hover { border-color:var(--accent); color:var(--accent); }
+    .qty-value { font-size:0.9rem; font-weight:600; min-width:24px; text-align:center; }
+    .calc-summary {
+        background:var(--bg-glass); border:1px solid var(--border-glass);
+        border-radius:16px; padding:1.5rem; backdrop-filter:blur(10px);
+        position:sticky; top:100px; height:fit-content;
+    }
+    .calc-summary h3 { font-size:1.1rem; margin-bottom:1rem; display:flex; align-items:center; gap:0.5rem; }
+    .calc-summary h3 i { color:var(--accent); }
+    .volume-display { text-align:center; padding:1.5rem; border-radius:12px; background:rgba(245,166,35,0.05); border:1px solid rgba(245,166,35,0.1); margin-bottom:1rem; }
+    .volume-display h2 { font-size:2.2rem; color:var(--accent); }
+    .volume-display p { font-size:0.8rem; color:var(--text-muted); }
+    .truck-rec { padding:1rem; border-radius:10px; background:rgba(74,222,128,0.05); border:1px solid rgba(74,222,128,0.1); margin-bottom:1rem; }
+    .truck-rec h4 { font-size:0.9rem; color:var(--success); margin-bottom:0.3rem; }
+    .truck-rec p { font-size:0.8rem; color:var(--text-secondary); }
+    .selected-items { max-height:200px; overflow-y:auto; }
+    .selected-item { display:flex; justify-content:space-between; padding:0.4rem 0; border-bottom:1px solid var(--border-glass); font-size:0.8rem; }
+    .selected-item span:first-child { color:var(--text-secondary); }
+    .selected-item span:last-child { color:var(--accent); font-weight:500; }
+    .calc-actions { display:flex; gap:0.5rem; margin-top:1rem; }
+    .calc-actions button { flex:1; padding:0.7rem; border-radius:8px; font-size:0.8rem; font-weight:600; }
+    .btn-reset { background:var(--bg-card); border:1px solid var(--border-glass); color:var(--text-secondary); transition:var(--transition); }
+    .btn-reset:hover { border-color:var(--danger); color:var(--danger); }
+
+    /* ---- FAQ ---- */
+    .faq { padding:100px 0; }
+    .faq-list { max-width:800px; margin:0 auto; display:flex; flex-direction:column; gap:0.8rem; }
+    .faq-item { background:var(--bg-card); border:1px solid var(--border-glass); border-radius:12px; overflow:hidden; transition:var(--transition); }
+    .faq-item:hover { border-color:rgba(245,166,35,0.1); }
+    .faq-question {
+        padding:1.2rem 1.5rem; display:flex; justify-content:space-between;
+        align-items:center; cursor:pointer; font-weight:500; font-size:0.95rem;
+    }
+    .faq-question i { color:var(--accent); transition:transform 0.3s ease; }
+    .faq-item.active .faq-question i { transform:rotate(180deg); }
+    .faq-answer {
+        max-height:0; overflow:hidden; transition:max-height 0.4s cubic-bezier(0.4,0,0.2,1),padding 0.4s;
+        padding:0 1.5rem; color:var(--text-secondary); font-size:0.9rem; line-height:1.7;
+    }
+    .faq-item.active .faq-answer { max-height:300px; padding:0 1.5rem 1.2rem; }
+
+    /* ---- Contact ---- */
+    .contact { padding:100px 0; background:linear-gradient(180deg,rgba(245,166,35,0.02),transparent); }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:3rem; }
+    .contact-info h2 { font-size:clamp(1.6rem,3vw,2.2rem); margin-bottom:1rem; }
+    .contact-info > p { color:var(--text-secondary); margin-bottom:2rem; }
+    .contact-cards { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+    .contact-card {
+        background:var(--bg-card); border:1px solid var(--border-glass);
+        border-radius:12px; padding:1.2rem; transition:var(--transition);
+    }
+    .contact-card:hover { border-color:rgba(245,166,35,0.15); }
+    .contact-card i { font-size:1.2rem; color:var(--accent); margin-bottom:0.5rem; }
+    .contact-card h4 { font-size:0.85rem; margin-bottom:0.2rem; }
+    .contact-card p { font-size:0.8rem; color:var(--text-secondary); }
+    .contact-form { background:var(--bg-glass); border:1px solid var(--border-glass); border-radius:16px; padding:2rem; backdrop-filter:blur(10px); }
+
+    /* ---- Features Grid (Advanced Features) ---- */
+    .features { padding:100px 0; }
+    .features-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1.5rem; }
+    .feature-card {
+        background:var(--bg-card); border:1px solid var(--border-glass);
+        border-radius:16px; padding:1.8rem; transition:var(--transition);
+        position:relative; overflow:hidden;
+    }
+    .feature-card:hover { transform:translateY(-4px); border-color:rgba(245,166,35,0.15); box-shadow:var(--shadow-glow); }
+    .feature-card .badge-new {
+        position:absolute; top:1rem; right:1rem;
+        padding:0.2rem 0.6rem; border-radius:50px;
+        background:rgba(245,166,35,0.15); color:var(--accent);
+        font-size:0.65rem; font-weight:700; text-transform:uppercase;
+    }
+    .feature-icon { width:48px; height:48px; border-radius:12px; background:rgba(245,166,35,0.1); border:1px solid rgba(245,166,35,0.2); display:flex; align-items:center; justify-content:center; color:var(--accent); font-size:1.2rem; margin-bottom:1rem; }
+    .feature-card h3 { font-size:1rem; margin-bottom:0.5rem; }
+    .feature-card p { font-size:0.85rem; color:var(--text-secondary); line-height:1.6; }
+
+    /* ---- Price Simulator ---- */
+    .simulator { padding:100px 0; background:linear-gradient(180deg,transparent,rgba(245,166,35,0.02)); }
+    .sim-container { max-width:700px; margin:0 auto; background:var(--bg-glass); border:1px solid var(--border-glass); border-radius:20px; padding:2.5rem; backdrop-filter:blur(10px); }
+    .sim-slider { margin-bottom:1.5rem; }
+    .sim-slider label { display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.5rem; }
+    .sim-slider label span { color:var(--accent); font-weight:600; }
+    .sim-slider input[type="range"] { width:100%; -webkit-appearance:none; height:6px; border-radius:3px; background:var(--bg-card); outline:none; }
+    .sim-slider input[type="range"]::-webkit-slider-thumb { -webkit-appearance:none; width:20px; height:20px; border-radius:50%; background:var(--accent); cursor:pointer; box-shadow:0 0 10px rgba(245,166,35,0.4); }
+    .sim-result { text-align:center; padding:2rem; border-radius:16px; background:rgba(245,166,35,0.05); border:1px solid rgba(245,166,35,0.1); margin-top:2rem; }
+    .sim-result h3 { font-size:0.9rem; color:var(--text-muted); margin-bottom:0.5rem; }
+    .sim-result .price { font-size:3rem; color:var(--accent); font-weight:800; }
+    .sim-result .price-note { font-size:0.8rem; color:var(--text-muted); margin-top:0.5rem; }
+    .sim-breakdown { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-top:1.5rem; }
+    .sim-break-item { text-align:center; padding:1rem; border-radius:10px; background:var(--bg-card); }
+    .sim-break-item h4 { font-size:0.8rem; color:var(--text-muted); }
+    .sim-break-item p { font-size:1.1rem; color:var(--text-primary); font-weight:600; }
+
+    /* ---- Moving Timeline Dashboard ---- */
+    .timeline { padding:80px 0; }
+    .timeline-container { max-width:800px; margin:0 auto; }
+    .timeline-progress { height:6px; background:var(--bg-card); border-radius:3px; margin-bottom:2rem; overflow:hidden; }
+    .timeline-progress-bar { height:100%; background:var(--gradient-accent); border-radius:3px; transition:width 0.5s ease; width:0; }
+    .timeline-list { display:flex; flex-direction:column; gap:0.8rem; }
+    .timeline-item { display:flex; align-items:center; gap:1rem; padding:1rem 1.2rem; background:var(--bg-card); border:1px solid var(--border-glass); border-radius:10px; cursor:pointer; transition:var(--transition); }
+    .timeline-item:hover { border-color:rgba(245,166,35,0.1); }
+    .timeline-item.completed { border-color:rgba(74,222,128,0.2); background:rgba(74,222,128,0.03); }
+    .timeline-item.completed .timeline-check { background:var(--success); border-color:var(--success); }
+    .timeline-item.completed .timeline-check i { display:block; }
+    .timeline-check {
+        width:24px; height:24px; border-radius:50%; border:2px solid var(--border-glass);
+        display:flex; align-items:center; justify-content:center; flex-shrink:0; transition:var(--transition);
+    }
+    .timeline-check i { display:none; font-size:0.65rem; color:var(--bg-primary); }
+    .timeline-text { flex:1; }
+    .timeline-text h4 { font-size:0.9rem; }
+    .timeline-text p { font-size:0.8rem; color:var(--text-muted); }
+    .timeline-phase { font-size:0.7rem; padding:0.2rem 0.6rem; border-radius:50px; background:var(--bg-glass); color:var(--text-muted); }
+
+    /* ---- Footer ---- */
+    .footer { background:var(--bg-secondary); border-top:1px solid var(--border-glass); padding:60px 0 0; }
+    .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:3rem; margin-bottom:3rem; }
+    .footer-brand p { color:var(--text-secondary); font-size:0.9rem; margin:1rem 0; line-height:1.6; }
+    .footer-social { display:flex; gap:0.8rem; }
+    .footer-social a {
+        width:38px; height:38px; border-radius:10px;
+        border:1px solid var(--border-glass); background:var(--bg-card);
+        display:flex; align-items:center; justify-content:center;
+        color:var(--text-secondary); font-size:0.95rem;
+        transition:var(--transition);
+    }
+    .footer-social a:hover { border-color:var(--accent); color:var(--accent); background:rgba(245,166,35,0.05); transform:translateY(-2px); }
+    .footer h4 { font-size:0.95rem; margin-bottom:1.2rem; color:var(--text-primary); }
+    .footer-links { display:flex; flex-direction:column; gap:0.6rem; }
+    .footer-links a { color:var(--text-secondary); font-size:0.85rem; transition:var(--transition); display:flex; align-items:center; gap:0.5rem; }
+    .footer-links a:hover { color:var(--accent); padding-left:0.3rem; }
+    .footer-links a i { font-size:0.6rem; color:var(--accent); }
+    .footer-contact p { color:var(--text-secondary); font-size:0.85rem; margin-bottom:0.5rem; display:flex; align-items:center; gap:0.5rem; }
+    .footer-contact p i { color:var(--accent); font-size:0.9rem; width:18px; }
+    .footer-bottom {
+        border-top:1px solid var(--border-glass); padding:1.5rem 0;
+        display:flex; justify-content:space-between; align-items:center;
+        flex-wrap:wrap; gap:1rem;
+    }
+    .footer-bottom p { color:var(--text-muted); font-size:0.8rem; }
+    .footer-bottom-links { display:flex; gap:1.5rem; }
+    .footer-bottom-links a { color:var(--text-muted); font-size:0.8rem; transition:var(--transition); }
+    .footer-bottom-links a:hover { color:var(--accent); }
+
+    /* ---- Floating Action Buttons ---- */
+    .fab-container { position:fixed; bottom:2rem; right:2rem; z-index:999; display:flex; flex-direction:column; gap:0.8rem; }
+    .fab {
+        width:56px; height:56px; border-radius:50%;
+        display:flex; align-items:center; justify-content:center;
+        font-size:1.3rem; color:#fff; box-shadow:0 4px 15px rgba(0,0,0,0.3);
+        transition:var(--transition); position:relative;
+    }
+    .fab:hover { transform:scale(1.1); }
+    .fab-call { background:var(--success); }
+    .fab-whatsapp { background:#25d366; }
+    .fab-calc { background:var(--accent); color:#1a1200; }
+    .fab-top { background:var(--bg-glass); border:1px solid var(--border-glass); color:var(--text-primary); opacity:0; visibility:hidden; }
+    .fab-top.visible { opacity:1; visibility:visible; }
+    .fab-tooltip {
+        position:absolute; right:calc(100% + 10px); top:50%; transform:translateY(-50%);
+        padding:0.4rem 0.8rem; border-radius:6px; background:var(--bg-secondary);
+        border:1px solid var(--border-glass); color:var(--text-secondary);
+        font-size:0.75rem; white-space:nowrap; opacity:0; visibility:hidden;
+        transition:var(--transition);
+    }
+    .fab:hover .fab-tooltip { opacity:1; visibility:visible; }
+
+    /* ---- Toast Notifications ---- */
+    .toast-container { position:fixed; top:100px; right:2rem; z-index:10000; display:flex; flex-direction:column; gap:0.5rem; }
+    .toast {
+        padding:1rem 1.5rem; border-radius:10px; background:var(--bg-glass);
+        border:1px solid var(--border-glass); backdrop-filter:blur(20px);
+        color:var(--text-primary); font-size:0.9rem; font-weight:500;
+        box-shadow:var(--shadow-card); transform:translateX(120%);
+        transition:transform 0.4s cubic-bezier(0.4,0,0.2,1);
+        display:flex; align-items:center; gap:0.8rem; max-width:350px;
+    }
+    .toast.show { transform:translateX(0); }
+    .toast.success { border-color:rgba(74,222,128,0.3); }
+    .toast.error { border-color:rgba(248,113,113,0.3); }
+    .toast.info { border-color:rgba(96,165,250,0.3); }
+    .toast i { font-size:1rem; }
+    .toast.success i { color:var(--success); }
+    .toast.error i { color:var(--danger); }
+    .toast.info i { color:var(--info); }
+
+    /* ---- Back to Top ---- */
+
+    /* ---- Scroll Reveal ---- */
+    .reveal { opacity:0; transform:translateY(30px); transition:all 0.6s cubic-bezier(0.4,0,0.2,1); }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .reveal-delay-1 { transition-delay:0.1s; }
+    .reveal-delay-2 { transition-delay:0.2s; }
+    .reveal-delay-3 { transition-delay:0.3s; }
+    .reveal-delay-4 { transition-delay:0.4s; }
+
+    /* ---- Animations ---- */
+    @keyframes float { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-10px);} }
+    @keyframes pulse-glow { 0%,100%{box-shadow:0 0 20px rgba(245,166,35,0.1);} 50%{box-shadow:0 0 40px rgba(245,166,35,0.25);} }
+    @keyframes gradient-shift { 0%{background-position:0% 50%;} 50%{background-position:100% 50%;} 100%{background-position:0% 50%;} }
+    .animate-float { animation:float 6s ease-in-out infinite; }
+    .animate-pulse-glow { animation:pulse-glow 3s ease-in-out infinite; }
+
+    /* ---- Special Offers ---- */
+    .offers { padding:80px 0; }
+    .offers-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.5rem; }
+    .offer-card {
+        background:var(--bg-card); border:1px solid var(--border-glass);
+        border-radius:16px; padding:2rem; text-align:center;
+        transition:var(--transition); position:relative; overflow:hidden;
+    }
+    .offer-card::after {
+        content:''; position:absolute; top:-50%; right:-50%;
+        width:200%; height:200%; background:radial-gradient(circle,rgba(245,166,35,0.03) 0%,transparent 70%);
+        pointer-events:none;
+    }
+    .offer-card:hover { border-color:rgba(245,166,35,0.15); transform:translateY(-3px); }
+    .offer-card h3 { font-size:1.5rem; color:var(--accent); margin-bottom:0.5rem; }
+    .offer-card p { color:var(--text-secondary); font-size:0.9rem; }
+    .offer-card .offer-tag { display:inline-block; margin-top:1rem; padding:0.3rem 0.8rem; border-radius:50px; background:rgba(245,166,35,0.1); color:var(--accent); font-size:0.75rem; font-weight:600; }
+
+    /* ---- Traffic Intel ---- */
+    .traffic-widget { background:var(--bg-card); border:1px solid var(--border-glass); border-radius:16px; padding:1.5rem; }
+    .traffic-hours { display:grid; grid-template-columns:repeat(7,1fr); gap:0.5rem; margin-top:1rem; }
+    .traffic-hour { text-align:center; padding:0.6rem 0.3rem; border-radius:8px; background:var(--bg-glass); font-size:0.75rem; }
+    .traffic-hour.best { background:rgba(74,222,128,0.1); border:1px solid rgba(74,222,128,0.2); color:var(--success); }
+    .traffic-hour.good { background:rgba(96,165,250,0.1); border:1px solid rgba(96,165,250,0.2); color:var(--info); }
+    .traffic-hour.avoid { background:rgba(248,113,113,0.1); border:1px solid rgba(248,113,113,0.2); color:var(--danger); }
+
+    /* ---- Move Readiness Score ---- */
+    .readiness-ring { width:150px; height:150px; margin:0 auto 1.5rem; position:relative; }
+    .readiness-ring svg { transform:rotate(-90deg); }
+    .readiness-ring .ring-bg { fill:none; stroke:var(--bg-card); stroke-width:8; }
+    .readiness-ring .ring-progress { fill:none; stroke:var(--accent); stroke-width:8; stroke-linecap:round; stroke-dasharray:377; stroke-dashoffset:377; transition:stroke-dashoffset 1s ease; }
+    .readiness-value { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); font-size:2rem; font-weight:800; color:var(--accent); }
+
+    /* ---- Responsive ---- */
+    @media (max-width:992px) {
+        .hero-grid, .why-grid, .contact-grid, .calc-content { grid-template-columns:1fr; }
+        .footer-grid { grid-template-columns:1fr 1fr; }
+        .hero { padding:100px 5% 60px; }
+        .sim-breakdown { grid-template-columns:1fr; }
+    }
+    @media (max-width:768px) {
+        .nav-links { display:none; }
+        .nav-toggle { display:flex; }
+        .navbar { height:64px; }
+        .mobile-menu { top:64px; }
+        .hero-content { text-align:center; }
+        .hero-stats { justify-content:center; }
+        .hero-buttons { justify-content:center; }
+        .footer-grid { grid-template-columns:1fr; gap:2rem; }
+        .contact-cards { grid-template-columns:1fr; }
+        .why-visual { grid-template-columns:1fr; }
+        .fab-container { bottom:1rem; right:1rem; }
+        .toast-container { right:1rem; left:1rem; top:80px; }
+        .toast { max-width:none; }
+    }
+
+    /* ---- Print ---- */
+    @media print {
+        .navbar, .fab-container, .hero-form-card { display:none; }
+        body { background:#fff; color:#000; }
+    }
+
+    /* ---- Scrollbar ---- */
+    ::-webkit-scrollbar { width:8px; }
+    ::-webkit-scrollbar-track { background:var(--bg-primary); }
+    ::-webkit-scrollbar-thumb { background:var(--border-glass); border-radius:4px; }
+    ::-webkit-scrollbar-thumb:hover { background:var(--accent); }
+
+    /* ---- Selection ---- */
+    ::selection { background:rgba(245,166,35,0.3); color:var(--text-primary); }
+    </style>
+</head>
+<body>
+    <!-- Particle Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <a href="#" class="nav-logo">Kahlon<span>Movers</span></a>
+        <div class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#services">Services</a>
+            <a href="#calculator">Volume Calculator</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact" class="nav-cta">Get Quote</a>
+        </div>
+        <div class="nav-toggle" id="navToggle" aria-label="Toggle menu" role="button" tabindex="0">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#calculator">Volume Calculator</a>
+        <a href="#simulator">Price Simulator</a>
+        <a href="#features">Features</a>
+        <a href="#about">About Us</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#timeline">Moving Checklist</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:0469913334" class="nav-cta">Call 0469 913 334</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-grid">
+            <div class="hero-content reveal">
+                <div class="badge"><i class="fas fa-star"></i> Melbourne's Trusted Removalists</div>
+                <h1>Your Local & <span class="highlight">Affordable</span> Movers in Melbourne</h1>
+                <p class="subtitle">We don't just move boxes; we move lives. Team Kahlon Movers Melbourne is one of the most sought after removalists in Melbourne, working round the clock, 7 days a week for your stress-free, effortless and on-time relocation.</p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <h3>351+</h3>
+                        <p>Google Reviews</p>
+                    </div>
+                    <div class="hero-stat">
+                        <h3>452+</h3>
+                        <p>Find A Mover</p>
+                    </div>
+                    <div class="hero-stat">
+                        <h3>10+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary"><i class="fas fa-paper-plane"></i> Get a Free Quote</a>
+                    <a href="tel:0469913334" class="btn-secondary"><i class="fas fa-phone"></i> 0469 913 334</a>
+                </div>
+            </div>
+            <div class="hero-form-card reveal reveal-delay-2 animate-pulse-glow">
+                <h3><i class="fas fa-truck-moving"></i> Get a Quick Quote</h3>
+                <p class="form-sub">Fill in your details for an exact estimation</p>
+                <form id="quoteForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="qfName">Name *</label>
+                            <input type="text" id="qfName" name="name" required placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="qfPhone">Phone *</label>
+                            <input type="tel" id="qfPhone" name="phone" required placeholder="04XX XXX XXX">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="qfEmail">Email</label>
+                            <input type="email" id="qfEmail" name="email" placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="qfDate">Moving Date</label>
+                            <input type="date" id="qfDate" name="moveDate">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="qfFrom">Moving From *</label>
+                            <input type="text" id="qfFrom" name="from" required placeholder="Suburb">
+                        </div>
+                        <div class="form-group">
+                            <label for="qfTo">Moving To *</label>
+                            <input type="text" id="qfTo" name="to" required placeholder="Suburb">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="qfDetails">Additional Details</label>
+                        <textarea id="qfDetails" name="details" placeholder="Bedrooms, stairs, special items..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit" id="quoteSubmit">
+                        <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Quote Request</span>
+                        <div class="spinner"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="badge">Our Services</div>
+                <h2>Comprehensive Moving Solutions</h2>
+                <p>We offer quick & powerful relocation solutions. From local house moves to interstate relocations, we've got you covered.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-home"></i></div>
+                    <h3>House Removal</h3>
+                    <p>Complete household moving services. We handle everything from packing to unloading with utmost care for your belongings.</p>
+                    <a href="#" class="service-link" onclick="showToast('House Removal details coming soon!','info')">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card reveal reveal-delay-1">
+                    <div class="service-icon"><i class="fas fa-building"></i></div>
+                    <h3>Office Relocation</h3>
+                    <p>Minimize downtime with our efficient office moving services. We work after hours and weekends to keep your business running.</p>
+                    <a href="#" class="service-link" onclick="showToast('Office Relocation details coming soon!','info')">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card reveal reveal-delay-2">
+                    <div class="service-icon"><i class="fas fa-couch"></i></div>
+                    <h3>Furniture Removal</h3>
+                    <p>Specialized furniture moving with protective wrapping. From pianos to antique pieces, we move it all safely.</p>
+                    <a href="#" class="service-link" onclick="showToast('Furniture Removal details coming soon!','info')">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-route"></i></div>
+                    <h3>Interstate Moving</h3>
+                    <p>Moving across state lines? We provide seamless interstate relocation services with tracking and insurance coverage.</p>
+                    <a href="#" class="service-link" onclick="showToast('Interstate Moving details coming soon!','info')">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card reveal reveal-delay-1">
+                    <div class="service-icon"><i class="fas fa-box-open"></i></div>
+                    <h3>Packing Services</h3>
+                    <p>Professional packing with quality materials. We pack, label, and organize so you don't have to lift a finger.</p>
+                    <a href="#" class="service-link" onclick="showToast('Packing Services details coming soon!','info')">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card reveal reveal-delay-2">
+                    <div class="service-icon"><i class="fas fa-warehouse"></i></div>
+                    <h3>Storage Services</h3>
+                    <p>Secure short-term and long-term storage solutions. Climate-controlled facilities with 24/7 surveillance.</p>
+                    <a href="#" class="service-link" onclick="showToast('Storage Services details coming soon!','info')">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="offers" id="offers">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="badge">Special Offers</div>
+                <h2>Book Today & Save</h2>
+                <p>Take advantage of our exclusive offers and make your move even more affordable.</p>
+            </div>
+            <div class="offers-grid">
+                <div class="offer-card reveal">
+                    <i class="fas fa-calendar-check" style="font-size:2rem;color:var(--accent);margin-bottom:1rem;"></i>
+                    <h3>$10 OFF</h3>
+                    <p>Book two weeks in advance and get $10 off your total bill.</p>
+                    <span class="offer-tag">Early Bird</span>
+                </div>
+                <div class="offer-card reveal reveal-delay-1">
+                    <i class="fas fa-user-friends" style="font-size:2rem;color:var(--accent);margin-bottom:1rem;"></i>
+                    <h3>5% OFF</h3>
+                    <p>Pensioners receive 5% off the total moving bill.</p>
+                    <span class="offer-tag">Senior Discount</span>
+                </div>
+                <div class="offer-card reveal reveal-delay-2">
+                    <i class="fas fa-phone-volume" style="font-size:2rem;color:var(--accent);margin-bottom:1rem;"></i>
+                    <h3>FREE Quote</h3>
+                    <p>Call us anytime for a free, no-obligation moving estimate.</p>
+                    <span class="offer-tag">24/7 Service</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volume Calculator Section -->
+    <section class="volume-calc" id="calculator">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="badge"><i class="fas fa-calculator"></i> Volume Calculator</div>
+                <h2>Calculate Your Move Volume</h2>
+                <p>Select items from each room to estimate the total volume and get the recommended truck size for your move.</p>
+            </div>
+            <div class="calc-container reveal">
+                <div class="calc-tabs">
+                    <button class="calc-tab active" data-room="living"><i class="fas fa-couch"></i> Living Room</button>
+                    <button class="calc-tab" data-room="kitchen"><i class="fas fa-utensils"></i> Kitchen</button>
+                    <button class="calc-tab" data-room="bedroom"><i class="fas fa-bed"></i> Bedroom</button>
+                    <button class="calc-tab" data-room="dining"><i class="fas fa-chair"></i> Dining</button>
+                    <button class="calc-tab" data-room="office"><i class="fas fa-laptop"></i> Office</button>
+                    <button class="calc-tab" data-room="outdoor"><i class="fas fa-tree"></i> Outdoor</button>
+                    <button class="calc-tab" data-room="boxes"><i class="fas fa-box"></i> Boxes</button>
+                </div>
+                <div class="calc-content">
+                    <div class="calc-items" id="calcItems">
+                        <!-- Items populated by JavaScript -->
+                    </div>
+                    <div class="calc-summary">
+                        <h3><i class="fas fa-truck"></i> Move Summary</h3>
+                        <div class="volume-display">
+                            <h2 id="totalVolume">0.00</h2>
+                            <p>Total Cubic Meters (m³)</p>
+                        </div>
+                        <div class="truck-rec" id="truckRec">
+                            <h4><i class="fas fa-check-circle"></i> Recommended Truck</h4>
+                            <p id="truckText">Add items to see recommendation</p>
+                        </div>
+                        <div id="selectedItemsList" style="margin-bottom:1rem;">
+                            <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0.5rem;">Selected Items:</p>
+                            <div class="selected-items" id="selectedItems"><p style="font-size:0.8rem;color:var(--text-muted);font-style:italic;">No items selected</p></div>
+                        </div>
+                        <div class="calc-actions">
+                            <button class="btn-reset" onclick="resetCalculator()"><i class="fas fa-redo"></i> Reset</button>
+                            <a href="#contact" class="btn-primary" style="text-align:center;font-size:0.8rem;padding:0.7rem;"><i class="fas fa-paper-plane"></i> Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Price Simulator Section -->
+    <section class="simulator" id="simulator">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="badge"><i class="fas fa-dollar-sign"></i> Live Price Simulator</div>
+                <h2>Instant Moving Price Estimate</h2>
+                <p>Get an instant estimate for your move. Adjust the sliders to see how different factors affect the price.</p>
+            </div>
+            <div class="sim-container reveal">
+                <div class="sim-slider">
+                    <label>Bedrooms <span id="bedroomVal">2 bedrooms</span></label>
+                    <input type="range" id="bedrooms" min="0" max="5" value="2" step="1" oninput="updatePrice()">
+                </div>
+                <div class="sim-slider">
+                    <label>Distance (km) <span id="distVal">15 km</span></label>
+                    <input type="range" id="distance" min="1" max="100" value="15" oninput="updatePrice()">
+                </div>
+                <div class="sim-slider">
+                    <label>Flight of Stairs <span id="stairsVal">1 flight</span></label>
+                    <input type="range" id="stairs" min="0" max="5" value="1" step="1" oninput="updatePrice()">
+                </div>
+                <div class="sim-slider">
+                    <label>Packing Service <span id="packVal">No packing</span></label>
+                    <input type="range" id="packing" min="0" max="2" value="0" step="1" oninput="updatePrice()">
+                </div>
+                <div class="sim-slider">
+                    <label>Storage (weeks) <span id="storeVal">0 weeks</span></label>
+                    <input type="range" id="storage" min="0" max="12" value="0" oninput="updatePrice()">
+                </div>
+                <div class="sim-result">
+                    <h3>Estimated Price Range</h3>
+                    <div class="price" id="priceRange">$450 - $650</div>
+                    <div class="sim-breakdown">
+                        <div class="sim-break-item">
+                            <h4>Base Rate</h4>
+                            <p id="basePrice">$350</p>
+                        </div>
+                        <div class="sim-break-item">
+                            <h4>Distance</h4>
+                            <p id="distPrice">$75</p>
+                        </div>
+                        <div class="sim-break-item">
+                            <h4>Extras</h4>
+                            <p id="extrasPrice">$100</p>
+                        </div>
+                    </div>
+                    <p class="price-note">* This is an estimate only. Final price depends on specific requirements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us" id="about">
+        <div class="container">
+            <div class="why-grid">
+                <div class="why-content reveal">
+                    <div class="badge">Why Choose Us</div>
+                    <h2>Melbourne's Most Trusted Removalists</h2>
+                    <p>Kahlon Movers is one of the most sought after removalists in Melbourne. We have earned our name in the moving and packing business with sheer dedication and extensive care in every minor detail.</p>
+                    <div class="why-list">
+                        <div class="why-item">
+                            <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+                            <div>
+                                <h4>Complete Insurance Coverage</h4>
+                                <p>We take the onus. In case of any damage or loss, we cover the cost or replace it.</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <div class="why-icon"><i class="fas fa-clock"></i></div>
+                            <div>
+                                <h4>24/7 Customer Support</h4>
+                                <p>We work round the clock, 7 days a week. Our customer service is always available.</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <div class="why-icon"><i class="fas fa-users"></i></div>
+                            <div>
+                                <h4>Top-Skilled Movers</h4>
+                                <p>Our team consists of the most experienced movers and packers in the industry.</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <div class="why-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                            <div>
+                                <h4>Affordable Pricing</h4>
+                                <p>Competitive rates without compromising on quality. Special discounts available.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-visual reveal reveal-delay-2">
+                    <div class="why-stat-box">
+                        <h4>1000+</h4>
+                        <p>Moves Completed</p>
+                    </div>
+                    <div class="why-stat-box">
+                        <h4>99%</h4>
+                        <p>Satisfaction Rate</p>
+                    </div>
+                    <div class="why-stat-box">
+                        <h4>24/7</h4>
+                        <p>Available</p>
+                    </div>
+                    <div class="why-stat-box">
+                        <h4>15min</h4>
+                        <p>Response Time</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="badge"><i class="fas fa-heart"></i> Testimonials</div>
+                <h2>What Our Clients Say</h2>
+                <p>Don't just take our word for it. Here's what our happy customers have to say about their moving experience.</p>
+            </div>
+            <div class="testi-grid">
+                <div class="testi-card reveal">
+                    <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testi-text">"We had a really great experience using Kahlon Movers. They texted us that they're on their way and will be at our location in 10 mins. They did a great job packing and unpacking the furniture. Such a smooth move!"</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">ED</div>
+                        <div><h5>Emma Doyle</h5><span>Director of ACE Coach</span></div>
+                    </div>
+                </div>
+                <div class="testi-card reveal reveal-delay-1">
+                    <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testi-text">"We used the guys last weekend, moving house with two pick up locations. They turned up on time, were very respectful, politely took orders and direction. They did not damage anything. Thanks guys!"</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">JJ</div>
+                        <div><h5>Jackie Jennings</h5><span>Interior Stylist</span></div>
+                    </div>
+                </div>
+                <div class="testi-card reveal reveal-delay-2">
+                    <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testi-text">"Excellent service! Professional service, arrived on time, took impeccable care of my furniture, packed the truck brilliantly to fit everything in, unpacked in super speed. I recommend this company above and beyond any other in Melbourne!"</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">L</div>
+                        <div><h5>Liz</h5><span>Happy Customer</span></div>
+                    </div>
+                </div>
+                <div class="testi-card reveal">
+                    <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testi-text">"Kahlon Movers made our move absolutely seamless. The team was professional, efficient, and took great care of all our belongings. I couldn't recommend them highly enough for anyone moving in Melbourne."</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">SM</div>
+                        <div><h5>Sarah Mitchell</h5><span>Residential Client</span></div>
+                    </div>
+                </div>
+                <div class="testi-card reveal reveal-delay-1">
+                    <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testi-text">"We used Kahlon for our office relocation. They handled everything from disassembling desks to setting up at the new location. Minimal downtime and exceptional service throughout!"</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">JC</div>
+                        <div><h5>James Chen</h5><span>Business Owner</span></div>
+                    </div>
+                </div>
+                <div class="testi-card reveal reveal-delay-2">
+                    <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testi-text">"Best removalists in Melbourne! I've moved multiple times and Kahlon Movers has been by far the most professional, careful, and efficient team. Great prices too!"</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">AP</div>
+                        <div><h5>Amanda Peters</h5><span>Repeat Customer</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Areas Served -->
+    <section class="areas" id="areas">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="badge"><i class="fas fa-map-marker-alt"></i> Service Areas</div>
+                <h2>Areas We Serve in Melbourne</h2>
+                <p>We cover all suburbs across Melbourne and surrounding areas. No matter where you're moving, we've got you covered.</p>
+            </div>
+            <div class="areas-grid reveal">
+                <span class="area-tag">Melbourne CBD</span>
+                <span class="area-tag">Melton</span>
+                <span class="area-tag">Sunbury</span>
+                <span class="area-tag">Bacchus Marsh</span>
+                <span class="area-tag">Point Cook</span>
+                <span class="area-tag">Caroline Springs</span>
+                <span class="area-tag">Newport</span>
+                <span class="area-tag">West Melbourne</span>
+                <span class="area-tag">St Kilda</span>
+                <span class="area-tag">Preston</span>
+                <span class="area-tag">Highett</span>
+                <span class="area-tag">Tarneit</span>
+                <span class="area-tag">Craigieburn</span>
+                <span class="area-tag">Truganina</span>
+                <span class="area-tag">Sydenham</span>
+                <span class="area-tag">Essendon</span>
+                <span class="area-tag">Footscray</span>
+                <span class="area-tag">Sunshine</span>
+                <span class="area-tag">Werribee</span>
+                <span class="area-tag">Hoppers Crossing</span>
+                <span class="area-tag">Williams Landing</span>
+                <span class="area-tag">Deer Park</span>
+                <span class="area-tag">St Albans</span>
+                <span class="area-tag">Keilor</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advanced Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="badge"><i class="fas fa-magic"></i> Smart Features</div>
+                <h2>Next-Gen Moving Experience</h2>
+                <p>We've reimagined the moving process with innovative tools and features to make your relocation smoother than ever.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <span class="badge-new">New</span>
+                    <div class="feature-icon"><i class="fas fa-dollar-sign"></i></div>
+                    <h3>Live Price Simulator</h3>
+                    <p>Get instant pricing estimates with our interactive sliders. Adjust bedrooms, distance, stairs, and services to see real-time price updates.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-1">
+                    <span class="badge-new">New</span>
+                    <div class="feature-icon"><i class="fas fa-traffic-light"></i></div>
+                    <h3>Traffic Intelligence</h3>
+                    <p>We analyze Melbourne traffic patterns to suggest the optimal moving times, avoiding peak hours and reducing delays.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-2">
+                    <span class="badge-new">New</span>
+                    <div class="feature-icon"><i class="fas fa-building"></i></div>
+                    <h3>Building Rules Database</h3>
+                    <p>Enter your address and we'll show building-specific requirements like lift bookings, loading bay access, and moving-hour restrictions.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <span class="badge-new">New</span>
+                    <div class="feature-icon"><i class="fas fa-passport"></i></div>
+                    <h3>Digital Inventory Passport</h3>
+                    <p>Create a reusable digital inventory with photos and condition records. Perfect for future moves, storage, and insurance claims.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon"><i class="fas fa-tasks"></i></div>
+                    <h3>Moving Timeline Dashboard</h3>
+                    <p>Personalised moving checklist with before, during, and after move tasks. Track your progress and stay organised.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3>Real-Time Crew Tracking</h3>
+                    <p>Track your moving truck in real-time. Know exactly when the crew will arrive and view team member profiles.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-user-shield"></i></div>
+                    <h3>Meet Your Crew</h3>
+                    <p>Get introduced to your actual removalists before moving day. See their experience, specialties, and build trust.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Damage Protection Visualiser</h3>
+                    <p>Interactive examples showing what's covered by our insurance. Clear visual explanations of protection levels.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon"><i class="fas fa-bell"></i></div>
+                    <h3>Neighbour Notification</h3>
+                    <p>Generate printable notices to inform your neighbours about your upcoming move. Be a considerate neighbour.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-plug"></i></div>
+                    <h3>Utility Switching Assistant</h3>
+                    <p>We help you organise electricity, gas, and internet connections at your new home. Never be without essentials.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Stress Support Resources</h3>
+                    <p>Moving is stressful. Access our curated tips, checklists, and resources designed to reduce anxiety.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Eco-Move Score</h3>
+                    <p>Track the environmental impact of your move. Choose sustainable options like reusable crates and recycling.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-question-circle"></i></div>
+                    <h3>"What Happens If..." Guide</h3>
+                    <p>Answers to common concerns: settlement delays, rain, extra boxes, access issues. Be prepared for anything.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon"><i class="fas fa-video"></i></div>
+                    <h3>Video Quote Concierge</h3>
+                    <p>Submit a video walkthrough of your home and receive an accurate quote without an in-person visit.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon"><i class="fas fa-capsules"></i></div>
+                    <h3>Move Memory Capsule</h3>
+                    <p>A digital keepsake of your moving day with photos, dates, and personalised messages to remember the journey.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Move Readiness Score</h3>
+                    <p>Track your preparation progress with a percentage score. Stay on top of tasks and never miss a thing.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-1">
+                    <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>Dispute Resolution Portal</h3>
+                    <p>In the rare event of issues, lodge claims, upload photos, and track resolutions transparently.</p>
+                </div>
+                <div class="feature-card reveal reveal-delay-2">
+                    <div class="feature-icon"><i class="fas fa-map-signs"></i></div>
+                    <h3>Suburb Relocation Guide</h3>
+                    <p>Local info for your new suburb: recycling centres, donation points, parking permits, schools, and community resources.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Traffic Intelligence Widget -->
+    <section class="areas" style="padding-top:0;">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="badge"><i class="fas fa-clock"></i> Melbourne Traffic Intelligence</div>
+                <h2>Best Times to Move</h2>
+                <p>Based on Melbourne traffic patterns, school zones, and roadworks data.</p>
+            </div>
+            <div class="traffic-widget reveal">
+                <div class="traffic-hours">
+                    <div class="traffic-hour avoid"><strong>6-8 AM</strong><br>Avoid<br>Rush Hour</div>
+                    <div class="traffic-hour good"><strong>8-10 AM</strong><br>Good<br>Off-Peak</div>
+                    <div class="traffic-hour best"><strong>10-12 PM</strong><br>Best<br>Optimal</div>
+                    <div class="traffic-hour good"><strong>12-2 PM</strong><br>Good<br>Lunch Lull</div>
+                    <div class="traffic-hour avoid"><strong>2-4 PM</strong><br>Avoid<br>School Zones</div>
+                    <div class="traffic-hour avoid"><strong>4-7 PM</strong><br>Avoid<br>Peak Hour</div>
+                    <div class="traffic-hour best"><strong>7-9 PM</strong><br>Best<br>Evening</div>
+                </div>
+                <p style="text-align:center;margin-top:1rem;font-size:0.8rem;color:var(--text-muted);"><i class="fas fa-info-circle"></i> Weekends offer the most flexibility. Friday afternoons book up fast - schedule early!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Moving Timeline Dashboard -->
+    <section class="timeline" id="timeline">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="badge"><i class="fas fa-clipboard-check"></i> Moving Checklist</div>
+                <h2>Your Moving Timeline</h2>
+                <p>Track your moving preparation with our interactive checklist. Click items to mark them as complete.</p>
+            </div>
+            <div class="timeline-container reveal">
+                <div class="readiness-ring">
+                    <svg width="150" height="150" viewBox="0 0 150 150">
+                        <circle class="ring-bg" cx="75" cy="75" r="60"/>
+                        <circle class="ring-progress" id="readinessRing" cx="75" cy="75" r="60"/>
+                    </svg>
+                    <div class="readiness-value" id="readinessScore">0%</div>
+                </div>
+                <div class="timeline-progress">
+                    <div class="timeline-progress-bar" id="timelineBar"></div>
+                </div>
+                <div class="timeline-list" id="timelineList">
+                    <div class="timeline-item" onclick="toggleTimeline(this)">
+                        <div class="timeline-check"><i class="fas fa-check"></i></div>
+                        <div class="timeline-text"><h4>Book your removalist</h4><p>Secure your moving date with Kahlon Movers</p></div>
+                        <span class="timeline-phase">4 Weeks Before</span>
+                    </div>
+                    <div class="timeline-item" onclick="toggleTimeline(this)">
+                        <div class="timeline-check"><i class="fas fa-check"></i></div>
+                        <div class="timeline-text"><h4>Start decluttering</h4><p>Sort items to keep, donate, sell, or discard</p></div>
+                        <span class="timeline-phase">3 Weeks Before</span>
+                    </div>
+                    <div class="timeline-item" onclick="toggleTimeline(this)">
+                        <div class="timeline-check"><i class="fas fa-check"></i></div>
+                        <div class="timeline-text"><h4>Gather packing supplies</h4><p>Boxes, tape, bubble wrap, markers</p></div>
+                        <span class="timeline-phase">3 Weeks Before</span>
+                    </div>
+                    <div class="timeline-item" onclick="toggleTimeline(this)">
+                        <div class="timeline-check"><i class="fas fa-check"></i></div>
+                        <div class="timeline-text"><h4>Notify utilities</h4><p>Arrange disconnection/reconnection of services</p></div>
+                        <span class="timeline-phase">2 Weeks Before</span>
+                    </div>
+                    <div class="timeline-item" onclick="toggleTimeline(this)">
+                        <div class="timeline-check"><i class="fas fa-check"></i></div>
+                        <div class="timeline-text"><h4>Update your address</h4><p>Banks, Medicare, driver's license, subscriptions</p></div>
+                        <span class="timeline-phase">2 Weeks Before</span>
+                    </div>
+                    <div class="timeline-item" onclick="toggleTimeline(this)">
+                        <div class="timeline-check"><i class="fas fa-check"></i></div>
+                        <div class="timeline-text"><h4>Pack non-essentials</h4><p>Start with items you use least frequently</p></div>
+                        <span class="timeline-phase">1 Week Before</span>
+                    </div>
+                    <div class="timeline-item" onclick="toggleTimeline(this)">
+                        <div class="timeline-check"><i class="fas fa-check"></i></div>
+                        <div class="timeline-text"><h4>Confirm move details</h4><p>Double-check time, addresses, contact numbers</p></div>
+                        <span class="timeline-phase">2 Days Before</span>
+                    </div>
+                    <div class="timeline-item" onclick="toggleTimeline(this)">
+                        <div class="timeline-check"><i class="fas fa-check"></i></div>
+                        <div class="timeline-text"><h4>Pack essentials box</h4><p>Toiletries, chargers, snacks, important documents</p></div>
+                        <span class="timeline-phase">1 Day Before</span>
+                    </div>
+                    <div class="timeline-item" onclick="toggleTimeline(this)">
+                        <div class="timeline-check"><i class="fas fa-check"></i></div>
+                        <div class="timeline-text"><h4>Moving Day!</h4><p>Be ready, stay hydrated, let the pros handle it</p></div>
+                        <span class="timeline-phase">MOVING DAY</span>
+                    </div>
+                    <div class="timeline-item" onclick="toggleTimeline(this)">
+                        <div class="timeline-check"><i class="fas fa-check"></i></div>
+                        <div class="timeline-text"><h4>Unpack and settle in</h4><p>Start with kitchen and bedrooms first</p></div>
+                        <span class="timeline-phase">After Move</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="badge"><i class="fas fa-question-circle"></i> FAQ</div>
+                <h2>Frequently Asked Questions</h2>
+                <p>Got questions? We've got answers. Here are some of the most common questions we receive.</p>
+            </div>
+            <div class="faq-list reveal">
+                <div class="faq-item active">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        How much do removalists cost in Melbourne?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">Removalist costs in Melbourne typically range from $100-$200 per hour depending on the size of the team and truck. For a standard 2-bedroom home move, expect to pay between $450-$900. Factors like distance, stairs, packing services, and special items (pianos, pool tables) can affect the price. Use our Live Price Simulator for a more accurate estimate.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        How far in advance should I book?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">We recommend booking at least 2-4 weeks in advance, especially for weekend moves which fill up quickly. For interstate moves, 4-6 weeks notice is ideal. However, we do accommodate last-minute moves when possible - just give us a call on 0469 913 334 and we'll do our best to fit you in.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        Are my belongings insured during the move?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">Yes! Kahlon Movers provides complete insurance coverage for your belongings during the move. In the rare case of any damage or loss, we take full responsibility and will either repair, replace, or compensate you for the item. Your peace of mind is our priority.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        Do you move pianos and fragile items?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">Absolutely! We have specialized equipment and trained staff for moving pianos, antiques, artwork, and other fragile items. We use protective padding, custom crates, and secure strapping to ensure these items arrive safely at your new home.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        What areas do you service?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">We service all suburbs across Melbourne and surrounding areas including Melton, Sunbury, Bacchus Marsh, Point Cook, Caroline Springs, Newport, West Melbourne, St Kilda, Preston, Highett, Tarneit, Craigieburn, Truganina, Sydenham, Essendon, Footscray, Sunshine, and many more. We also offer interstate moving services.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        Do you offer packing services?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">Yes, we offer full and partial packing services. Our team uses high-quality packing materials including boxes, bubble wrap, packing paper, and protective blankets. We can pack everything for you or just handle specific rooms or fragile items - whatever suits your needs and budget.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        What happens if it rains on moving day?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">Rain doesn't stop us! We come prepared with waterproof covers, floor protectors, and additional wrapping materials. Our trucks are fully enclosed, so your belongings stay dry during transit. In cases of severe weather that poses safety risks, we'll contact you to discuss rescheduling options.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        How do I get a quote?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">You can get a quote in three ways: (1) Fill out the quick quote form on our website, (2) Use our Volume Calculator to estimate your move size and get a tailored quote, (3) Call us directly at 0469 913 334 for an instant over-the-phone estimate. For complex moves, we can also arrange a free in-home assessment.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="badge"><i class="fas fa-envelope"></i> Contact Us</div>
+                <h2>Get In Touch</h2>
+                <p>Ready to move? Contact us today for a free quote or any questions you may have.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <h2>We'd Love to Hear From You</h2>
+                    <p>Whether you're planning a small apartment move or a large office relocation, our team is here to help make your move seamless.</p>
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <i class="fas fa-phone-alt"></i>
+                            <h4>Phone</h4>
+                            <p><a href="tel:0469913334">0469 913 334</a></p>
+                            <p><a href="tel:1800931833">1800 931 833</a></p>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fas fa-envelope"></i>
+                            <h4>Email</h4>
+                            <p><a href="mailto:office@kahlonmovers.com.au">office@kahlonmovers.com.au</a></p>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>Head Office</h4>
+                            <p>21 Trickey Avenue<br>Sydenham VIC 3037</p>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fas fa-clock"></i>
+                            <h4>Office Hours</h4>
+                            <p>Mon-Fri: 8AM - 6PM<br>Sat-Sun: 9AM - 5PM</p>
+                        </div>
+                    </div>
+                    <div style="margin-top:2rem;">
+                        <h4 style="margin-bottom:0.8rem;">Other Locations</h4>
+                        <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:0.4rem;"><i class="fas fa-map-pin" style="color:var(--accent);margin-right:0.5rem;"></i> 22 Safari Dr, Tarneit VIC 3029</p>
+                        <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:0.4rem;"><i class="fas fa-map-pin" style="color:var(--accent);margin-right:0.5rem;"></i> 5 Prominence Rise, Craigieburn VIC 3064</p>
+                        <p style="font-size:0.85rem;color:var(--text-secondary);"><i class="fas fa-warehouse" style="color:var(--accent);margin-right:0.5rem;"></i> Warehouse: 2/59 Paraweena Dr, Truganina VIC 3029</p>
+                    </div>
+                </div>
+                <div class="contact-form reveal reveal-delay-2">
+                    <h3 style="margin-bottom:0.3rem;">Send Us a Message</h3>
+                    <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:1.5rem;">Fill in the form and we'll get back to you within 15 minutes.</p>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cfName">Name *</label>
+                                <input type="text" id="cfName" required placeholder="Your name">
+                            </div>
+                            <div class="form-group">
+                                <label for="cfPhone">Phone *</label>
+                                <input type="tel" id="cfPhone" required placeholder="04XX XXX XXX">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="cfEmail">Email</label>
+                            <input type="email" id="cfEmail" placeholder="your@email.com">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cfFrom">Moving From</label>
+                                <input type="text" id="cfFrom2" placeholder="Suburb">
+                            </div>
+                            <div class="form-group">
+                                <label for="cfTo">Moving To</label>
+                                <input type="text" id="cfTo2" placeholder="Suburb">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="cfMessage">Message</label>
+                            <textarea id="cfMessage" rows="4" placeholder="Tell us about your move..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit" id="contactSubmit">
+                            <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+                            <div class="spinner"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">Kahlon<span>Movers</span></a>
+                    <p>Your Local & Affordable Movers in Melbourne. We don't just move boxes; we move lives. Professional, reliable, and always on time.</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/kahlonmoversmelbourne" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/kahlonmoversmelbourne" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com/kahlonmoversau" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.linkedin.com/company/kahlon-movers-melbourne" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <div class="footer-links">
+                        <a href="#services"><i class="fas fa-chevron-right"></i> House Removal</a>
+                        <a href="#services"><i class="fas fa-chevron-right"></i> Office Relocation</a>
+                        <a href="#services"><i class="fas fa-chevron-right"></i> Furniture Removal</a>
+                        <a href="#services"><i class="fas fa-chevron-right"></i> Interstate Moving</a>
+                        <a href="#services"><i class="fas fa-chevron-right"></i> Packing Services</a>
+                        <a href="#services"><i class="fas fa-chevron-right"></i> Storage Services</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="#home"><i class="fas fa-chevron-right"></i> Home</a>
+                        <a href="#about"><i class="fas fa-chevron-right"></i> About Us</a>
+                        <a href="#services"><i class="fas fa-chevron-right"></i> Services</a>
+                        <a href="#calculator"><i class="fas fa-chevron-right"></i> Volume Calculator</a>
+                        <a href="#faq"><i class="fas fa-chevron-right"></i> FAQ</a>
+                        <a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-phone"></i> <a href="tel:0469913334">0469 913 334</a></p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:1800931833">1800 931 833</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:office@kahlonmovers.com.au">office@kahlonmovers.com.au</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> 21 Trickey Avenue, Sydenham VIC 3037</p>
+                    <p><i class="fas fa-clock"></i> Mon-Fri: 8AM-6PM | Sat-Sun: 9AM-5PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kahlon Movers Melbourne. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="fab-container">
+        <a href="tel:0469913334" class="fab fab-call" aria-label="Call us">
+            <i class="fas fa-phone"></i>
+            <span class="fab-tooltip">Call Now</span>
+        </a>
+        <a href="https://wa.me/61469913334" class="fab fab-whatsapp" target="_blank" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+            <span class="fab-tooltip">WhatsApp</span>
+        </a>
+        <a href="#calculator" class="fab fab-calc" aria-label="Volume Calculator">
+            <i class="fas fa-calculator"></i>
+            <span class="fab-tooltip">Volume Calculator</span>
+        </a>
+        <button class="fab fab-top" id="fabTop" onclick="scrollToTop()" aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+            <span class="fab-tooltip">Back to Top</span>
+        </button>
+    </div>
+
+    <script>
+    // ============================================================
+    // KAHLON MOVERS - JAVASCRIPT
+    // ============================================================
+
+    // ---- Particle System ----
+    (function() {
+        const canvas = document.getElementById('particle-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let animationId;
+        let isActive = true;
+
+        function resize() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        resize();
+        window.addEventListener('resize', resize);
+
+        class Particle {
+            constructor() {
+                this.reset();
+            }
+            reset() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 1.5 + 0.3;
+                this.speedX = (Math.random() - 0.5) * 0.3;
+                this.speedY = (Math.random() - 0.5) * 0.3;
+                this.opacity = Math.random() * 0.5 + 0.1;
+                this.twinkle = Math.random() * Math.PI * 2;
+                this.twinkleSpeed = Math.random() * 0.02 + 0.005;
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+                this.twinkle += this.twinkleSpeed;
+                if (this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) {
+                    this.reset();
+                }
+            }
+            draw() {
+                const alpha = this.opacity * (0.5 + 0.5 * Math.sin(this.twinkle));
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(245, 166, 35, ${alpha})`;
+                ctx.fill();
+            }
+        }
+
+        // Create particles - limit for performance
+        const particleCount = Math.min(80, Math.floor(window.innerWidth / 20));
+        for (let i = 0; i < particleCount; i++) {
+            particles.push(new Particle());
+        }
+
+        // Draw constellation lines
+        function drawLines() {
+            for (let i = 0; i < particles.length; i++) {
+                for (let j = i + 1; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+                    if (dist < 100) {
+                        const alpha = (1 - dist / 100) * 0.08;
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.strokeStyle = `rgba(245, 166, 35, ${alpha})`;
+                        ctx.lineWidth = 0.5;
+                        ctx.stroke();
+                    }
+                }
+            }
+        }
+
+        function animate() {
+            if (!isActive) return;
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => { p.update(); p.draw(); });
+            drawLines();
+            animationId = requestAnimationFrame(animate);
+        }
+
+        // Pause when tab is hidden
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                isActive = false;
+                cancelAnimationFrame(animationId);
+            } else {
+                isActive = true;
+                animate();
+            }
+        });
+
+        animate();
+    })();
+
+    // ---- Volume Calculator Data ----
+    const calculatorData = {
+        living: [
+            { name: '3-Seater Sofa', volume: 2.5 },
+            { name: '2-Seater Sofa', volume: 1.8 },
+            { name: 'Armchair', volume: 0.8 },
+            { name: 'Coffee Table', volume: 0.5 },
+            { name: 'TV Unit', volume: 0.8 },
+            { name: 'TV 50-65"', volume: 0.3 },
+            { name: 'Bookshelf', volume: 1.2 },
+            { name: 'Side Table', volume: 0.3 },
+            { name: 'Rug', volume: 0.2 },
+            { name: 'Floor Lamp', volume: 0.2 },
+            { name: 'Entertainment Unit', volume: 1.0 },
+            { name: 'Cabinet', volume: 0.8 }
+        ],
+        kitchen: [
+            { name: 'Fridge Standard', volume: 1.2 },
+            { name: 'Fridge Large', volume: 1.8 },
+            { name: 'Washing Machine', volume: 0.6 },
+            { name: 'Dryer', volume: 0.5 },
+            { name: 'Dishwasher', volume: 0.6 },
+            { name: 'Microwave', volume: 0.15 },
+            { name: 'Dining Table', volume: 1.5 },
+            { name: 'Dining Chair', volume: 0.3 },
+            { name: 'Kitchen Island', volume: 1.0 },
+            { name: 'Bar Stool', volume: 0.2 },
+            { name: 'Pantry Cabinet', volume: 0.8 },
+            { name: 'Freezer', volume: 0.8 }
+        ],
+        bedroom: [
+            { name: 'King Bed + Mattress', volume: 2.5 },
+            { name: 'Queen Bed + Mattress', volume: 2.0 },
+            { name: 'Double Bed + Mattress', volume: 1.8 },
+            { name: 'Single Bed + Mattress', volume: 1.2 },
+            { name: 'Wardrobe Large', volume: 3.0 },
+            { name: 'Wardrobe Medium', volume: 2.0 },
+            { name: 'Chest of Drawers', volume: 1.0 },
+            { name: 'Bedside Table', volume: 0.3 },
+            { name: 'Dressing Table', volume: 0.8 },
+            { name: 'Tallboy', volume: 0.8 },
+            { name: 'Mirror', volume: 0.2 },
+            { name: 'Clothes Rack', volume: 0.4 }
+        ],
+        dining: [
+            { name: 'Dining Table 6-seat', volume: 1.5 },
+            { name: 'Dining Table 8-seat', volume: 2.0 },
+            { name: 'Dining Chair', volume: 0.3 },
+            { name: 'Buffet/Sideboard', volume: 1.2 },
+            { name: 'China Cabinet', volume: 1.5 },
+            { name: 'Bar Cart', volume: 0.4 },
+            { name: 'Display Cabinet', volume: 1.0 },
+            { name: 'Wine Rack', volume: 0.3 }
+        ],
+        office: [
+            { name: 'Office Desk', volume: 1.0 },
+            { name: 'Office Chair', volume: 0.5 },
+            { name: 'Filing Cabinet', volume: 0.6 },
+            { name: 'Bookshelf', volume: 1.0 },
+            { name: 'Printer/Scanner', volume: 0.2 },
+            { name: 'Computer Monitor', volume: 0.15 },
+            { name: 'Whiteboard', volume: 0.3 },
+            { name: 'Meeting Table', volume: 1.5 },
+            { name: 'Office Partition', volume: 0.5 },
+            { name: 'Server Rack', volume: 0.8 }
+        ],
+        outdoor: [
+            { name: 'Outdoor Table', volume: 1.0 },
+            { name: 'Outdoor Chair', volume: 0.3 },
+            { name: 'BBQ/Grill', volume: 0.8 },
+            { name: 'Outdoor Sofa', volume: 2.0 },
+            { name: 'Sun Lounge', volume: 0.6 },
+            { name: 'Garden Shed Items', volume: 1.5 },
+            { name: 'Lawn Mower', volume: 0.4 },
+            { name: 'Bicycle', volume: 0.3 },
+            { name: 'Potted Plant Large', volume: 0.4 },
+            { name: 'Potted Plant Small', volume: 0.1 },
+            { name: 'Outdoor Umbrella', volume: 0.3 },
+            { name: 'Tool Box', volume: 0.2 }
+        ],
+        boxes: [
+            { name: 'Large Box 60x40x40', volume: 0.096 },
+            { name: 'Medium Box 50x35x35', volume: 0.061 },
+            { name: 'Small Box 40x30x30', volume: 0.036 },
+            { name: 'Wardrobe Box', volume: 0.15 },
+            { name: 'Picture/Mirror Box', volume: 0.05 },
+            { name: 'TV Box', volume: 0.2 },
+            { name: 'Suitcase', volume: 0.1 },
+            { name: 'Duffle Bag', volume: 0.08 },
+            { name: 'Plastic Tub', volume: 0.06 },
+            { name: 'Archive Box', volume: 0.04 }
+        ]
+    };
+
+    // Calculator State
+    let selectedItems = {};
+    let currentRoom = 'living';
+
+    // Initialize Calculator
+    function initCalculator() {
+        renderCalcItems('living');
+        updateCalcSummary();
+    }
+
+    // Render Calculator Items
+    function renderCalcItems(room) {
+        const container = document.getElementById('calcItems');
+        const items = calculatorData[room];
+        container.innerHTML = items.map((item, index) => {
+            const key = `${room}_${index}`;
+            const qty = selectedItems[key] || 0;
+            return `
+                <div class="calc-item">
+                    <div class="calc-item-info">
+                        <h4>${item.name}</h4>
+                        <span>${item.volume} m³ each</span>
+                    </div>
+                    <div class="calc-qty">
+                        <button class="qty-btn" onclick="updateQty('${key}', -1, ${item.volume})">-</button>
+                        <span class="qty-value" id="qty_${key}">${qty}</span>
+                        <button class="qty-btn" onclick="updateQty('${key}', 1, ${item.volume})">+</button>
+                    </div>
+                </div>
+            `;
+        }).join('');
+    }
+
+    // Update Quantity
+    function updateQty(key, delta, volume) {
+        const current = selectedItems[key] || 0;
+        const newQty = Math.max(0, current + delta);
+        if (newQty > 0) {
+            selectedItems[key] = newQty;
+        } else {
+            delete selectedItems[key];
+        }
+        document.getElementById(`qty_${key}`).textContent = newQty;
+        updateCalcSummary();
+    }
+
+    // Update Calculator Summary
+    function updateCalcSummary() {
+        let total = 0;
+        const itemList = [];
+
+        for (const [key, qty] of Object.entries(selectedItems)) {
+            const [room, idx] = key.split('_');
+            const item = calculatorData[room][idx];
+            const itemTotal = item.volume * qty;
+            total += itemTotal;
+            itemList.push({ name: item.name, qty, volume: itemTotal });
+        }
+
+        document.getElementById('totalVolume').textContent = total.toFixed(2);
+
+        // Truck recommendation
+        let truckText = '';
+        let truckClass = '';
+        if (total === 0) {
+            truckText = 'Add items to see recommendation';
+        } else if (total <= 8) {
+            truckText = `Small Van (1-2t) - 2-3 hours estimated`;
+            truckClass = 'best';
+        } else if (total <= 15) {
+            truckText = `Medium Truck (3-4t) - 3-5 hours estimated`;
+            truckClass = 'good';
+        } else if (total <= 30) {
+            truckText = `Large Truck (6-8t) - 5-8 hours estimated`;
+            truckClass = 'good';
+        } else if (total <= 50) {
+            truckText = `Extra Large Truck (10-12t) - 8-12 hours estimated`;
+            truckClass = 'warning';
+        } else {
+            truckText = `Multiple Trucks Required - Full day+ estimated`;
+            truckClass = 'warning';
+        }
+        document.getElementById('truckText').textContent = truckText;
+
+        // Selected items list
+        const listContainer = document.getElementById('selectedItems');
+        if (itemList.length === 0) {
+            listContainer.innerHTML = '<p style="font-size:0.8rem;color:var(--text-muted);font-style:italic;">No items selected</p>';
+        } else {
+            listContainer.innerHTML = itemList.map(item => `
+                <div class="selected-item">
+                    <span>${item.qty}x ${item.name}</span>
+                    <span>${item.volume.toFixed(2)} m³</span>
+                </div>
+            `).join('');
+        }
+    }
+
+    // Reset Calculator
+    function resetCalculator() {
+        selectedItems = {};
+        renderCalcItems(currentRoom);
+        updateCalcSummary();
+        showToast('Calculator reset', 'info');
+    }
+
+    // Calculator Tab Switching
+    document.querySelectorAll('.calc-tab').forEach(tab => {
+        tab.addEventListener('click', function() {
+            document.querySelectorAll('.calc-tab').forEach(t => t.classList.remove('active'));
+            this.classList.add('active');
+            currentRoom = this.dataset.room;
+            renderCalcItems(currentRoom);
+        });
+    });
+
+    // ---- Price Simulator ----
+    function updatePrice() {
+        const bedrooms = parseInt(document.getElementById('bedrooms').value);
+        const distance = parseInt(document.getElementById('distance').value);
+        const stairs = parseInt(document.getElementById('stairs').value);
+        const packing = parseInt(document.getElementById('packing').value);
+        const storage = parseInt(document.getElementById('storage').value);
+
+        // Labels
+        const bedLabels = ['Studio', '1 bedroom', '2 bedrooms', '3 bedrooms', '4 bedrooms', '5+ bedrooms'];
+        const packLabels = ['No packing', 'Partial packing', 'Full packing'];
+        document.getElementById('bedroomVal').textContent = bedLabels[bedrooms];
+        document.getElementById('distVal').textContent = distance + ' km';
+        document.getElementById('stairsVal').textContent = stairs + (stairs === 1 ? ' flight' : ' flights');
+        document.getElementById('packVal').textContent = packLabels[packing];
+        document.getElementById('storeVal').textContent = storage + (storage === 1 ? ' week' : ' weeks');
+
+        // Price calculation
+        const baseRates = [250, 350, 450, 600, 750, 950];
+        let basePrice = baseRates[bedrooms];
+        let distPrice = Math.max(0, (distance - 5)) * 5;
+        let stairsPrice = stairs * 50;
+        let packPrice = packing * 150;
+        let storePrice = storage * 50;
+
+        let minTotal = basePrice + distPrice + stairsPrice + packPrice + storePrice;
+        let maxTotal = Math.round(minTotal * 1.3);
+
+        document.getElementById('priceRange').textContent = `$${minTotal} - $${maxTotal}`;
+        document.getElementById('basePrice').textContent = `$${basePrice}`;
+        document.getElementById('distPrice').textContent = `$${distPrice}`;
+        document.getElementById('extrasPrice').textContent = `$${stairsPrice + packPrice + storePrice}`;
+    }
+
+    // ---- FAQ Toggle ----
+    function toggleFaq(el) {
+        const item = el.parentElement;
+        const wasActive = item.classList.contains('active');
+
+        // Close all
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+
+        // Open clicked if wasn't active
+        if (!wasActive) {
+            item.classList.add('active');
+        }
+    }
+
+    // ---- Timeline Checklist ----
+    function toggleTimeline(el) {
+        el.classList.toggle('completed');
+        updateReadinessScore();
+    }
+
+    function updateReadinessScore() {
+        const items = document.querySelectorAll('.timeline-item');
+        const completed = document.querySelectorAll('.timeline-item.completed');
+        const pct = Math.round((completed.length / items.length) * 100);
+
+        document.getElementById('readinessScore').textContent = pct + '%';
+        document.getElementById('timelineBar').style.width = pct + '%';
+
+        // Ring animation
+        const circumference = 2 * Math.PI * 60;
+        const offset = circumference - (pct / 100) * circumference;
+        document.getElementById('readinessRing').style.strokeDashoffset = offset;
+    }
+
+    // ---- Toast Notifications ----
+    function showToast(message, type = 'info') {
+        const container = document.getElementById('toastContainer');
+        const toast = document.createElement('div');
+        toast.className = `toast ${type}`;
+
+        const icons = { success: 'fa-check-circle', error: 'fa-exclamation-circle', info: 'fa-info-circle' };
+        toast.innerHTML = `<i class="fas ${icons[type]}"></i> <span>${message}</span>`;
+
+        container.appendChild(toast);
+
+        // Trigger animation
+        requestAnimationFrame(() => {
+            toast.classList.add('show');
+        });
+
+        setTimeout(() => {
+            toast.classList.remove('show');
+            setTimeout(() => toast.remove(), 400);
+        }, 4000);
+    }
+
+    // ---- Mobile Menu ----
+    const navToggle = document.getElementById('navToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    navToggle.addEventListener('click', () => {
+        navToggle.classList.toggle('active');
+        mobileMenu.classList.toggle('open');
+        document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+    });
+
+    // Close mobile menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            navToggle.classList.remove('active');
+            mobileMenu.classList.remove('open');
+            document.body.style.overflow = '';
+        });
+    });
+
+    // ---- Navbar Scroll Effect ----
+    const navbar = document.getElementById('navbar');
+    let lastScroll = 0;
+
+    window.addEventListener('scroll', () => {
+        const scrollY = window.scrollY;
+
+        // Navbar background
+        if (scrollY > 50) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+
+        // Back to top button
+        const fabTop = document.getElementById('fabTop');
+        if (scrollY > 500) {
+            fabTop.classList.add('visible');
+        } else {
+            fabTop.classList.remove('visible');
+        }
+
+        lastScroll = scrollY;
+    });
+
+    // ---- Scroll to Top ----
+    function scrollToTop() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // ---- Scroll Reveal Animation ----
+    const revealElements = document.querySelectorAll('.reveal');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // ---- Active Navigation Link ----
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop - 100;
+            if (scrollY >= sectionTop) {
+                current = section.getAttribute('id');
+            }
+        });
+
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === '#' + current) {
+                link.classList.add('active');
+            }
+        });
+    });
+
+    // ---- Form Submissions ----
+    document.getElementById('quoteForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const btn = document.getElementById('quoteSubmit');
+        btn.classList.add('loading');
+        btn.disabled = true;
+
+        setTimeout(() => {
+            btn.classList.remove('loading');
+            btn.disabled = false;
+            showToast('Quote request submitted! We\'ll contact you within 15 minutes.', 'success');
+            this.reset();
+        }, 2000);
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const btn = document.getElementById('contactSubmit');
+        btn.classList.add('loading');
+        btn.disabled = true;
+
+        setTimeout(() => {
+            btn.classList.remove('loading');
+            btn.disabled = false;
+            showToast('Message sent successfully! We\'ll get back to you soon.', 'success');
+            this.reset();
+        }, 2000);
+    });
+
+    // ---- Smooth Scroll for Anchor Links ----
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+
+            const target = document.querySelector(targetId);
+            if (target) {
+                e.preventDefault();
+                const offset = target.offsetTop - 80;
+                window.scrollTo({ top: offset, behavior: 'smooth' });
+            }
+        });
+    });
+
+    // ---- Initialize ----
+    document.addEventListener('DOMContentLoaded', () => {
+        initCalculator();
+        updatePrice();
+        updateReadinessScore();
+    });
+
+    // ---- Keyboard Navigation ----
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            navToggle.classList.remove('active');
+            mobileMenu.classList.remove('open');
+            document.body.style.overflow = '';
+        }
+    });
+
+    // ---- Console Welcome ----
+    console.log('%c Kahlon Movers Melbourne ', 'background:#f5a623;color:#0a0e1a;font-size:16px;font-weight:bold;padding:8px 16px;border-radius:8px;');
+    console.log('%c Professional Removalists in Melbourne ', 'color:#f5a623;font-size:12px;');
+    console.log('%c Call: 0469 913 334 ', 'color:#4ade80;font-size:12px;');
+    </script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Kahlon Movers Melbourne",
+        "description": "Professional removalists in Melbourne offering house moves, office relocation, furniture removal and storage services.",
+        "url": "https://www.kahlonmovers.com.au/",
+        "telephone": "+61469913334",
+        "tollFree": "+611800931833",
+        "email": "office@kahlonmovers.com.au",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "21 Trickey Avenue",
+            "addressLocality": "Sydenham",
+            "addressRegion": "VIC",
+            "postalCode": "3037",
+            "addressCountry": "AU"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "-37.7006",
+            "longitude": "144.7739"
+        },
+        "openingHours": [
+            "Mo-Fr 08:00-18:00",
+            "Sa-Su 09:00-17:00"
+        ],
+        "priceRange": "$$",
+        "areaServed": {
+            "@type": "City",
+            "name": "Melbourne"
+        },
+        "serviceType": [
+            "House Removal",
+            "Office Relocation",
+            "Furniture Removal",
+            "Interstate Moving",
+            "Packing Services",
+            "Storage Services"
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "948"
+        },
+        "sameAs": [
+            "https://www.facebook.com/kahlonmoversmelbourne",
+            "https://www.instagram.com/kahlonmoversmelbourne",
+            "https://twitter.com/kahlonmoversau",
+            "https://www.linkedin.com/company/kahlon-movers-melbourne"
+        ]
+    }
+    </script>
+</body>
+</html>
